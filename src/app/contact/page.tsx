@@ -17,7 +17,7 @@ export default function ContactPage() {
         Balance Beam Corporation (doing business as Balance Beam Bookkeeping
         &amp; Tax)
         <br />
-        301 N. Lake Ave., Suite 600, Pasadena, CA 91101
+        177 E. Colorado Blvd., Pasadena, CA 91105
       </p>
 
       <p>
