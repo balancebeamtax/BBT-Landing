@@ -14,7 +14,7 @@ export default function ContactPage() {
   return (
     <LegalPage title="Contact">
       <p>
-        Balance Beam Corporation (doing business as Balance Beam Bookkeeping
+        Balance Beam (doing business as Balance Beam Bookkeeping
         &amp; Tax)
         <br />
         177 E. Colorado Blvd., Pasadena, CA 91105

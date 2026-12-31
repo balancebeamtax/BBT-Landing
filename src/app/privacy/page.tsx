@@ -160,8 +160,8 @@ export default function PrivacyPage() {
       </p>
 
       <p>
-        <Lead>Contact.</Lead> Balance Beam Corporation, 301 N. Lake Ave., Suite
-        600, Pasadena, CA 91101 ·{" "}
+        <Lead>Contact.</Lead> Balance Beam Corporation, 177 E. Colorado
+        Blvd., Pasadena, CA 91105 ·{" "}
         <a href="mailto:admin@balancebeamteam.com" className={linkClass}>
           admin@balancebeamteam.com
         </a>{" "}
